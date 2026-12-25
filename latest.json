@@ -1,13 +1,19 @@
 {
-  "versionCode": 159,
-  "versionName": "0.2.0.9",
-  "notes": "Actualización de prueba. Verifica que la aplicación pueda detectar, descargar e instalar una versión nueva sin perder datos.",
+  "versionCode": 160,
+  "versionName": "0.2.1.0",
+  "notes": "Se retiró el cartel GET VIP de Inicio y la opción VIP / quitar anuncios del perfil. Se mantiene el reproductor y el actualizador.",
   "patches": [
     {
       "fromCode": 158,
-      "path": "patch-158-159.json",
+      "path": "patch-158-160.json",
       "baseSha256": "09a8b5f79a904e6e84a45cded5156ad10d574efd028ab508c7ed72356f183ff4",
-      "targetSha256": "38b64017cf028b18cb2477486a6de262fdd1f886eeb90482019a28c0369918da"
+      "targetSha256": "90437a89fbbd536c704d9e7881ba3223c4073c6dc7a9a9a3da7a0b5d1d165981"
+    },
+    {
+      "fromCode": 159,
+      "path": "patch-159-160.json",
+      "baseSha256": "38b64017cf028b18cb2477486a6de262fdd1f886eeb90482019a28c0369918da",
+      "targetSha256": "90437a89fbbd536c704d9e7881ba3223c4073c6dc7a9a9a3da7a0b5d1d165981"
     }
   ]
 }
