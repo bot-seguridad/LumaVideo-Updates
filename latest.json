@@ -1,25 +1,31 @@
 {
-  "versionCode": 161,
-  "versionName": "0.2.1.1",
-  "notes": "Diagnóstico local de cierres al abrir videos. Al volver a abrir la aplicación, permite copiar el registro de error. No envía datos automáticamente.",
+  "versionCode": 162,
+  "versionName": "0.2.1.2",
+  "notes": "Diagnóstico ampliado del error de apertura del reproductor: captura causas internas y detalles estructurales de la vista. No envía datos automáticamente.",
   "patches": [
     {
-      "fromCode": 158,
-      "path": "patch-158-161.json",
-      "baseSha256": "09a8b5f79a904e6e84a45cded5156ad10d574efd028ab508c7ed72356f183ff4",
-      "targetSha256": "56b2ae6b99514b2aa6edb9594d961902249bdbd36fcd4d12c4caa05cb205fb70"
-    },
-    {
-      "fromCode": 159,
-      "path": "patch-159-161.json",
-      "baseSha256": "38b64017cf028b18cb2477486a6de262fdd1f886eeb90482019a28c0369918da",
-      "targetSha256": "56b2ae6b99514b2aa6edb9594d961902249bdbd36fcd4d12c4caa05cb205fb70"
+      "fromCode": 161,
+      "path": "patch-161-162.json",
+      "baseSha256": "56b2ae6b99514b2aa6edb9594d961902249bdbd36fcd4d12c4caa05cb205fb70",
+      "targetSha256": "db52309fec306aeaa59d61e9045a5cd89a947316922047058236caf030d53c69"
     },
     {
       "fromCode": 160,
-      "path": "patch-160-161.json",
+      "path": "patch-160-162.json",
       "baseSha256": "90437a89fbbd536c704d9e7881ba3223c4073c6dc7a9a9a3da7a0b5d1d165981",
-      "targetSha256": "56b2ae6b99514b2aa6edb9594d961902249bdbd36fcd4d12c4caa05cb205fb70"
+      "targetSha256": "db52309fec306aeaa59d61e9045a5cd89a947316922047058236caf030d53c69"
+    },
+    {
+      "fromCode": 159,
+      "path": "patch-159-162.json",
+      "baseSha256": "38b64017cf028b18cb2477486a6de262fdd1f886eeb90482019a28c0369918da",
+      "targetSha256": "db52309fec306aeaa59d61e9045a5cd89a947316922047058236caf030d53c69"
+    },
+    {
+      "fromCode": 158,
+      "path": "patch-158-162.json",
+      "baseSha256": "09a8b5f79a904e6e84a45cded5156ad10d574efd028ab508c7ed72356f183ff4",
+      "targetSha256": "db52309fec306aeaa59d61e9045a5cd89a947316922047058236caf030d53c69"
     }
   ]
 }
