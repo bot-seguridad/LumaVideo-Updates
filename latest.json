@@ -3,6 +3,7 @@
   "versionName": "0.2.2.6",
   "notes": "Conexión local simplificada: descubrimiento automático de TVs GreenTuber, lista de dispositivos por nombre y aprobación/rechazo en la TV. Ya no requiere escribir IP ni código largo. Mantiene enviar videos y controles de reproducción por red local cifrada.",
   "patches": [
+    {"fromCode": 165, "path": "patch-165-176.json", "baseSha256": "b3a0eb8a97bc13378a5c754584ff88b14fbf89d8e2e4e1ab78792cbcbd52f5d4", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
     {"fromCode": 166, "path": "patch-166-176.json", "baseSha256": "66f1162b794c2fbe26b271134424fa79fd1a48aeafaed7d67dd3c561cf0b910d", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
     {"fromCode": 167, "path": "patch-167-176.json", "baseSha256": "1c96d78a76a4f367bb303ffc77d635785409657edb5cc2f8404d307d69eb5824", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
     {"fromCode": 168, "path": "patch-168-176.json", "baseSha256": "310d565a14b2878de5fe4da97baea460a16f9b6170a1b0a46260d21cf5018f03", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
