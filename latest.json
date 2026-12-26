@@ -1,43 +1,13 @@
 {
-  "versionCode": 164,
-  "versionName": "0.2.1.4",
-  "notes": "Notificaciones de nuevas versiones de GitHub: comprobación en segundo plano aproximadamente cada hora y botón Actualizar dentro de la aplicación. Conserva el reproductor de 0.2.1.3.",
+  "versionCode": 166,
+  "versionName": "0.2.1.6",
+  "notes": "Nueva interfaz de Android TV con menú lateral, cuadrícula de videos y selector de modo TV. Reparación de recursos de Apariencia. Actualización directa desde 0.2.1.5; si tenés 0.2.1.4 o anterior, instalá el APK 0.2.1.6 privado manualmente sin desinstalar.",
   "patches": [
     {
-      "fromCode": 163,
-      "path": "patch-163-164.json",
-      "baseSha256": "ed095a295900410f0b0b5f4a14890b2edf3d86f2b26f33ec8403c914c3eed9d0",
-      "targetSha256": "2fcca4b697e88c98f2fd9d88a2335638f7381e0611b3e4c26fb29705895e7b39"
-    },
-    {
-      "fromCode": 158,
-      "path": "patch-158-164.json",
-      "baseSha256": "09a8b5f79a904e6e84a45cded5156ad10d574efd028ab508c7ed72356f183ff4",
-      "targetSha256": "2fcca4b697e88c98f2fd9d88a2335638f7381e0611b3e4c26fb29705895e7b39"
-    },
-    {
-      "fromCode": 159,
-      "path": "patch-158-164.json",
-      "baseSha256": "38b64017cf028b18cb2477486a6de262fdd1f886eeb90482019a28c0369918da",
-      "targetSha256": "2fcca4b697e88c98f2fd9d88a2335638f7381e0611b3e4c26fb29705895e7b39"
-    },
-    {
-      "fromCode": 160,
-      "path": "patch-158-164.json",
-      "baseSha256": "90437a89fbbd536c704d9e7881ba3223c4073c6dc7a9a9a3da7a0b5d1d165981",
-      "targetSha256": "2fcca4b697e88c98f2fd9d88a2335638f7381e0611b3e4c26fb29705895e7b39"
-    },
-    {
-      "fromCode": 161,
-      "path": "patch-158-164.json",
-      "baseSha256": "56b2ae6b99514b2aa6edb9594d961902249bdbd36fcd4d12c4caa05cb205fb70",
-      "targetSha256": "2fcca4b697e88c98f2fd9d88a2335638f7381e0611b3e4c26fb29705895e7b39"
-    },
-    {
-      "fromCode": 162,
-      "path": "patch-158-164.json",
-      "baseSha256": "db52309fec306aeaa59d61e9045a5cd89a947316922047058236caf030d53c69",
-      "targetSha256": "2fcca4b697e88c98f2fd9d88a2335638f7381e0611b3e4c26fb29705895e7b39"
+      "fromCode": 165,
+      "path": "patch-165-166.json",
+      "baseSha256": "b3a0eb8a97bc13378a5c754584ff88b14fbf89d8e2e4e1ab78792cbcbd52f5d4",
+      "targetSha256": "66f1162b794c2fbe26b271134424fa79fd1a48aeafaed7d67dd3c561cf0b910d"
     }
   ]
 }
