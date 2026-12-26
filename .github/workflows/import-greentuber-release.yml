@@ -34,6 +34,9 @@ jobs:
           python3 - <<'PY'
           import base64, json, os, pathlib, shutil
           latest_path=pathlib.Path("latest.json")
+          if not pathlib.Path("dist/latest179.json").is_file():
+              print("No verified 0.2.2.9 release yet; leaving the current feed unchanged.")
+              raise SystemExit(0)
           current=json.loads(latest_path.read_text(encoding="utf-8"))
           target=json.loads(pathlib.Path("dist/latest179.json").read_text(encoding="utf-8"))
           if current.get("versionCode",0) >= target["versionCode"]:
