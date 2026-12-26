@@ -1,19 +1,25 @@
 {
-  "versionCode": 167,
-  "versionName": "0.2.1.7",
-  "notes": "Nuevo reproductor de prueba para Android TV: pantalla completa, botones grandes, navegación por control remoto separada de la posición del video. Mantiene el reproductor interno y la interfaz móvil. Actualización directa desde 0.2.1.5 o 0.2.1.6; versiones anteriores requieren el APK privado.",
+  "versionCode": 168,
+  "versionName": "0.2.1.8",
+  "notes": "Android TV: inicio con encabezado y navegación lateral, teclado para búsqueda, perfil en dos columnas, selector TV de calidad y velocidad y corrección del borde de foco durante reproducción. Versión de prueba. Celular y motor de reproducción sin cambios.",
   "patches": [
+    {
+      "fromCode": 167,
+      "baseSha256": "1c96d78a76a4f367bb303ffc77d635785409657edb5cc2f8404d307d69eb5824",
+      "path": "patch-167-168-r1.json",
+      "targetSha256": "310d565a14b2878de5fe4da97baea460a16f9b6172b1a0b46260d21cf5018f03"
+    },
     {
       "fromCode": 166,
       "baseSha256": "66f1162b794c2fbe26b271134424fa79fd1a48aeafaed7d67dd3c561cf0b910d",
-      "path": "patch-166-167.json",
-      "targetSha256": "1c96d78a76a4f367bb303ffc77d635785409657edb5cc2f8404d307d69eb5824"
+      "path": "patch-166-168.json",
+      "targetSha256": "310d565a14b2878de5fe4da97baea460a16f9b6172b1a0b46260d21cf5018f03"
     },
     {
       "fromCode": 165,
       "baseSha256": "b3a0eb8a97bc13378a5c754584ff88b14fbf89d8e2e4e1ab78792cbcbd52f5d4",
-      "path": "patch-165-167.json",
-      "targetSha256": "1c96d78a76a4f367bb303ffc77d635785409657edb5cc2f8404d307d69eb5824"
+      "path": "patch-165-168.json",
+      "targetSha256": "310d565a14b2878de5fe4da97baea460a16f9b6172b1a0b46260d21cf5018f03"
     }
   ]
 }
