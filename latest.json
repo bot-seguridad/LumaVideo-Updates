@@ -1,13 +1,19 @@
 {
-  "versionCode": 166,
-  "versionName": "0.2.1.6",
-  "notes": "Nueva interfaz de Android TV con menú lateral, cuadrícula de videos y selector de modo TV. Reparación de recursos de Apariencia. Actualización directa desde 0.2.1.5; si tenés 0.2.1.4 o anterior, instalá el APK 0.2.1.6 privado manualmente sin desinstalar.",
+  "versionCode": 167,
+  "versionName": "0.2.1.7",
+  "notes": "Nuevo reproductor de prueba para Android TV: pantalla completa, botones grandes, navegación por control remoto separada de la posición del video. Mantiene el reproductor interno y la interfaz móvil. Actualización directa desde 0.2.1.5 o 0.2.1.6; versiones anteriores requieren el APK privado.",
   "patches": [
     {
+      "fromCode": 166,
+      "baseSha256": "66f1162b794c2fbe26b271134424fa79fd1a48aeafaed7d67dd3c561cf0b910d",
+      "path": "patch-166-167.json",
+      "targetSha256": "1c96d78a76a4f367bb303ffc77d635785409657edb5cc2f8404d307d69eb5824"
+    },
+    {
       "fromCode": 165,
-      "path": "patch-165-166.json",
       "baseSha256": "b3a0eb8a97bc13378a5c754584ff88b14fbf89d8e2e4e1ab78792cbcbd52f5d4",
-      "targetSha256": "66f1162b794c2fbe26b271134424fa79fd1a48aeafaed7d67dd3c561cf0b910d"
+      "path": "patch-165-167.json",
+      "targetSha256": "1c96d78a76a4f367bb303ffc77d635785409657edb5cc2f8404d307d69eb5824"
     }
   ]
 }
