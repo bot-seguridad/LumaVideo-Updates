@@ -1,15 +1,26 @@
-# Actualizaciones de GreenTuber
+# GreenTuber — Actualizaciones
 
-## Descargar la versión completa
+## Descargar última versión
+
+**GreenTuber 0.2.2.8 · Android y Android TV**
+
+[![Descargar última versión](./assets/descargar-apk.svg)](https://github.com/bot-seguridad/LumaVideo-Updates/raw/refs/heads/main/GreenTuber-0.2.2.8.apk)
 
 [Descargar GreenTuber 0.2.2.8 APK](https://github.com/bot-seguridad/LumaVideo-Updates/raw/refs/heads/main/GreenTuber-0.2.2.8.apk)
 
-Abrí el archivo en Android y confirmá la actualización sobre la instalación existente. Conservá la app instalada para mantener sus datos. Android puede pedir permiso para instalar desde el navegador o gestor de archivos.
+### Si tenés GreenTuber 0.2.1.4
 
-SHA-256: `04ece39455d5887b2d6ee578d8b0968fff9934c688e32bdc280bf9382d1bb9bc`
+1. Pulsá **Descargar última versión**.
+2. Abrí el APK descargado y confirmá **Actualizar**.
+3. Mantené instalada la app anterior para conservar sus datos. Android puede pedir permiso de instalación al navegador o al gestor de archivos.
+4. Después, usá **Check for updates / Buscar actualizaciones** dentro de GreenTuber para las próximas versiones.
 
-## Actualizaciones dentro de la app
+No necesitás iniciar sesión en GitHub. Si Android informa que la firma no coincide, detené la instalación y conservá la app existente.
 
-`latest.json` y los parches permiten actualizar desde los códigos 165 a 177 cuando el APK instalado coincide exactamente con el original. Para 0.2.1.4 (164), instalá primero el APK completo de arriba. Después podrás recibir nuevas actualizaciones desde GreenTuber.
+### Verificación
 
-Los archivos en `apk-parts` se usan para publicar el APK completo mediante GitHub Actions. No contienen claves privadas.
+SHA-256 del APK: `04ece39455d5887b2d6ee578d8b0968fff9934c688e32bdc280bf9382d1bb9bc`
+
+El archivo `latest.json` y los parches permiten actualizar desde los códigos 165 a 177 cuando el APK instalado coincide con el original. Para el código 164 se usa la descarga completa de arriba.
+
+Los archivos en `apk-parts` se usan para publicar el APK mediante GitHub Actions. No contienen claves privadas.
