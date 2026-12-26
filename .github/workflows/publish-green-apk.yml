@@ -1,0 +1,29 @@
+name: Publicar APK GreenTuber
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'apk-parts/0.2.2.8/**'
+      - '.github/workflows/publish-green-apk.yml'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Reconstruir y verificar APK
+        run: |
+          set -eu
+          cat apk-parts/0.2.2.8/part-00 apk-parts/0.2.2.8/part-01 apk-parts/0.2.2.8/part-02 apk-parts/0.2.2.8/part-03 > GreenTuber-0.2.2.8.apk
+          echo '04ece39455d5887b2d6ee578d8b0968fff9934c688e32bdc280bf9382d1bb9bc  GreenTuber-0.2.2.8.apk' | sha256sum -c -
+      - name: Publicar archivo verificado
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add GreenTuber-0.2.2.8.apk
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publicar GreenTuber 0.2.2.8 firmado'
+            git push
+          fi
