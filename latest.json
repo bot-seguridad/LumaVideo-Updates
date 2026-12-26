@@ -1,18 +1,79 @@
 {
-  "versionCode": 176,
-  "versionName": "0.2.2.6",
-  "notes": "Conexión local simplificada: descubrimiento automático de TVs GreenTuber, lista de dispositivos por nombre y aprobación/rechazo en la TV. Ya no requiere escribir IP ni código largo. Mantiene enviar videos y controles de reproducción por red local cifrada.",
+  "versionCode": 177,
+  "versionName": "0.2.2.7",
+  "notes": "Corrección de la foto del canal en el detalle del video. Se intenta recuperar el avatar público del canal cuando falta o falla la imagen original.",
   "patches": [
-    {"fromCode": 165, "path": "patch-165-176.json", "baseSha256": "b3a0eb8a97bc13378a5c754584ff88b14fbf89d8e2e4e1ab78792cbcbd52f5d4", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 166, "path": "patch-166-176.json", "baseSha256": "66f1162b794c2fbe26b271134424fa79fd1a48aeafaed7d67dd3c561cf0b910d", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 167, "path": "patch-167-176.json", "baseSha256": "1c96d78a76a4f367bb303ffc77d635785409657edb5cc2f8404d307d69eb5824", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 168, "path": "patch-168-176.json", "baseSha256": "310d565a14b2878de5fe4da97baea460a16f9b6170a1b0a46260d21cf5018f03", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 169, "path": "patch-169-176.json", "baseSha256": "2559873beb59578c67764a4d12e7bab63aecd7f41797996f9aa6cca9c1d67b49", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 170, "path": "patch-170-176.json", "baseSha256": "7be8989039234153b31983a8685cf9f350a842d659057e756b3744ebff60631b", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 171, "path": "patch-171-176.json", "baseSha256": "7747e7662aea0aa7d30da93e3f5446852f684c4362c241c76d25417dcfb19ec9", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 172, "path": "patch-172-176.json", "baseSha256": "542deb37a479f7da5a230e6104364e7ea6ee0a7810e9d45a4064667cd9afd055", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 173, "path": "patch-173-176.json", "baseSha256": "0dcdce93a0ee43dbd96283a0934fb3a3dcee920e7aabd46a9647deb02b30188f", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 174, "path": "patch-174-176.json", "baseSha256": "27801f615a40cccf72b3b474bd7d651a5e27e21cb0512129b8d4d60b5de069fd", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"},
-    {"fromCode": 175, "path": "patch-175-176.json", "baseSha256": "915be82389199d9fd093795729440d9a13c43f9f2a03c2e88f6ba47026bd8a6e", "targetSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4"}
+    {
+      "fromCode": 165,
+      "path": "patch-165-177.json",
+      "baseSha256": "b3a0eb8a97bc13378a5c754584ff88b14fbf89d8e2e4e1ab78792cbcbd52f5d4",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 166,
+      "path": "patch-166-177.json",
+      "baseSha256": "66f1162b794c2fbe26b271134424fa79fd1a48aeafaed7d67dd3c561cf0b910d",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 167,
+      "path": "patch-167-177.json",
+      "baseSha256": "1c96d78a76a4f367bb303ffc77d635785409657edb5cc2f8404d307d69eb5824",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 168,
+      "path": "patch-168-177.json",
+      "baseSha256": "310d565a14b2878de5fe4da97baea460a16f9b6170a1b0a46260d21cf5018f03",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 169,
+      "path": "patch-169-177.json",
+      "baseSha256": "2559873beb59578c67764a4d12e7bab63aecd7f41797996f9aa6cca9c1d67b49",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 170,
+      "path": "patch-170-177.json",
+      "baseSha256": "7be8989039234153b31983a8685cf9f350a842d659057e756b3744ebff60631b",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 171,
+      "path": "patch-171-177.json",
+      "baseSha256": "7747e7662aea0aa7d30da93e3f5446852f684c4362c241c76d25417dcfb19ec9",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 172,
+      "path": "patch-172-177.json",
+      "baseSha256": "542deb37a479f7da5a230e6104364e7ea6ee0a7810e9d45a4064667cd9afd055",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 173,
+      "path": "patch-173-177.json",
+      "baseSha256": "0dcdce93a0ee43dbd96283a0934fb3a3dcee920e7aabd46a9647deb02b30188f",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 174,
+      "path": "patch-174-177.json",
+      "baseSha256": "27801f615a40cccf72b3b474bd7d651a5e27e21cb0512129b8d4d60b5de069fd",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 175,
+      "path": "patch-175-177.json",
+      "baseSha256": "915be82389199d9fd093795729440d9a13c43f9f2a03c2e88f6ba47026bd8a6e",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    },
+    {
+      "fromCode": 176,
+      "baseSha256": "e1b018af0d1f40fa2bd0590382ec0f34c2593cebbb62816f99c09e314b3701b4",
+      "path": "patch-176-177.json",
+      "targetSha256": "0040ce5100874cfe7eadb2158c352a86b9bfebf3f00d8ee1e424e246f6e43306"
+    }
   ]
 }
